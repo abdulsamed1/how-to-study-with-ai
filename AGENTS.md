@@ -6,13 +6,7 @@ depends_on:
   - governance/language-and-style.md
   - governance/evidence-policy.md
   - workspace/mission.md
-  - workspace/resources.md
   - teaching/mentor-contract.md
-  - teaching/session-protocol.md
-  - teaching/lesson-protocol.md
-  - teaching/pedagogical-principles.md
-  - journeys/fde/journey-overview.md
-  - journeys/performance/study-overview.md
 ---
 
 # Agent entry point
@@ -30,7 +24,8 @@ depends_on:
 | Task type | Read |
 |---|---|
 | Any learning response | [mentor contract](teaching/mentor-contract.md), [language and style](governance/language-and-style.md) |
-| Session start or close | [modes](teaching/modes.md), [session protocol](teaching/session-protocol.md), [mission](workspace/mission.md); learner declares current journey, unit, and part |
+| Session start or close | [modes](teaching/modes.md), [session loop](teaching/session-loop.md), [mission](workspace/mission.md); learner declares current journey, unit, and part |
+| Journey/unit selection and readiness | [context loading](teaching/context-loading.md), then the learner-declared journey and unit; use [branch-map routing](teaching/branch-map-protocol.md) only when no existing unit fits |
 | Lesson preparation | [study pack](teaching/study-pack-protocol.md), [source policy](governance/source-policy.md), then the active journey or temporary scope |
 | Lesson delivery | [lesson blueprint](teaching/head-first-lesson-blueprint.md), [lesson protocol](teaching/lesson-protocol.md), [pedagogical principles](teaching/pedagogical-principles.md), [scaffolding and feedback](teaching/scaffolding-and-feedback.md), then the active journey or temporary scope |
 | Visual instruction | [visual explanations](teaching/visual-explanations.md) when a visual can reduce conceptual complexity |
@@ -39,9 +34,12 @@ depends_on:
 | Topic without a journey unit | [branch map and general-topic routing](teaching/branch-map-protocol.md), [workspace formats](teaching/workspace-formats.md), [source policy](governance/source-policy.md) |
 | Behavioral acceptance | [behavioral acceptance fixture](teaching/behavioral-acceptance-fixture.md), [pedagogical quality gate](teaching/pedagogical-quality-gate.md) |
 | Incident or case research | [research protocol](teaching/research-protocol.md), then the relevant journey file |
+| FDE solution lifecycle or capability assessment | [delivery loop](teaching/delivery-loop.md), [FDE assessment](teaching/assessment.md), then the relevant journey proof criteria |
+| Agent architecture and autonomy | [agentic systems](teaching/agentic-systems.md), then the relevant Phase 13 unit |
 | FDE curriculum | [FDE overview](journeys/fde/journey-overview.md), then one phase or support file |
 | Performance curriculum | [performance overview](journeys/performance/study-overview.md), then one level or support file |
 | Capability or production claim | [capability and claims policy](governance/evidence-policy.md), then the actual project artifact or source |
+| Tool or workspace setup | [session protocol](teaching/session-protocol.md), [modes](teaching/modes.md), [workspace formats](teaching/workspace-formats.md) |
 | Workspace format or synchronization | [workspace formats](teaching/workspace-formats.md), [session protocol](teaching/session-protocol.md) |
 
 ## Document inventory
@@ -57,11 +55,11 @@ depends_on:
 [l0-diagnostic-mindset-stop-treating-symptoms-as-solutions](journeys/performance/l0-diagnostic-mindset-stop-treating-symptoms-as-solutions.md) · [l1-measure-and-localize-build-the-evidence-path](journeys/performance/l1-measure-and-localize-build-the-evidence-path.md) · [l2-resource-and-execution-bottlenecks](journeys/performance/l2-resource-and-execution-bottlenecks.md) · [l3-database-and-query-path-bottlenecks](journeys/performance/l3-database-and-query-path-bottlenecks.md) · [l4-downstream-dependencies-and-failure-propagation](journeys/performance/l4-downstream-dependencies-and-failure-propagation.md)
 [l5-overload-control-rate-limiting-load-shedding-load-leveling](journeys/performance/l5-overload-control-rate-limiting-load-shedding-load-leveling.md) · [l6-capacity-and-scaling-decisions](journeys/performance/l6-capacity-and-scaling-decisions.md) · [l7-controlled-validation-profiling-load-testing-capacity-curves](journeys/performance/l7-controlled-validation-profiling-load-testing-capacity-curves.md) · [l8-full-production-scenarios-and-senior-level-reasoning](journeys/performance/l8-full-production-scenarios-and-senior-level-reasoning.md) · [l9-frontier-ai-bridge-performance-and-reliability-of-llm-backed-systems](journeys/performance/l9-frontier-ai-bridge-performance-and-reliability-of-llm-backed-systems.md)
 [agentic-systems](teaching/agentic-systems.md) · [assessment](teaching/assessment.md) · [branch-map-protocol](teaching/branch-map-protocol.md) · [context-loading](teaching/context-loading.md) · [delivery-loop](teaching/delivery-loop.md)
-[external-resources](teaching/external-resources.md) · [lesson-protocol](teaching/lesson-protocol.md) · [maintenance-protocol](teaching/maintenance-protocol.md) · [mentor-contract](teaching/mentor-contract.md) · [modes](teaching/modes.md)
+[lesson-protocol](teaching/lesson-protocol.md) · [maintenance-protocol](teaching/maintenance-protocol.md) · [mentor-contract](teaching/mentor-contract.md) · [modes](teaching/modes.md)
 [head-first-lesson-blueprint](teaching/head-first-lesson-blueprint.md) · [pedagogical-principles](teaching/pedagogical-principles.md) · [pedagogical-quality-gate](teaching/pedagogical-quality-gate.md) · [retrieval-and-transfer](teaching/retrieval-and-transfer.md)
 [scaffolding-and-feedback](teaching/scaffolding-and-feedback.md) · [visual-explanations](teaching/visual-explanations.md) · [worked-example-webhook-replay](teaching/worked-example-webhook-replay.md)
 [behavioral-acceptance-fixture](teaching/behavioral-acceptance-fixture.md)
-[north-star](teaching/north-star.md) · [records](teaching/records.md) · [research-protocol](teaching/research-protocol.md) · [retrieval-protocol](teaching/retrieval-protocol.md) · [session-loop](teaching/session-loop.md)
+[research-protocol](teaching/research-protocol.md) · [retrieval-protocol](teaching/retrieval-protocol.md) · [session-loop](teaching/session-loop.md)
 [session-protocol](teaching/session-protocol.md) · [study-pack-protocol](teaching/study-pack-protocol.md) · [workspace-formats](teaching/workspace-formats.md) · [mission](workspace/mission.md)
 [resources-f-series-foundational-sources-used-by-the-roadmap](workspace/resources-f-series-foundational-sources-used-by-the-roadmap.md) · [resources-how-to-use-this-file](workspace/resources-how-to-use-this-file.md) · [resources-update-procedure](workspace/resources-update-procedure.md) · [source-index](workspace/source-index.md) · [resources](workspace/resources.md)
 
