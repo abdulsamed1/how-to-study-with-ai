@@ -40,7 +40,7 @@ depends_on:
 | Performance curriculum | [performance overview](journeys/performance/study-overview.md), then one level or support file |
 | Capability or production claim | [capability and claims policy](governance/evidence-policy.md), then the actual project artifact or source |
 | Tool or workspace setup | [session protocol](teaching/session-protocol.md), [modes](teaching/modes.md), [workspace formats](teaching/workspace-formats.md) |
-| Workspace format or synchronization | [workspace formats](teaching/workspace-formats.md), [session protocol](teaching/session-protocol.md) |
+| Workspace artifact format or layout | [workspace formats](teaching/workspace-formats.md), [session protocol](teaching/session-protocol.md) |
 
 ## Document inventory
 
