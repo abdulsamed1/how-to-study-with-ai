@@ -1,6 +1,6 @@
 ---
-purpose: Preserves the detailed mentor procedure for one teaching concern.
-read_when: When the named mentor procedure is needed.
+purpose: Defines how to assess current FDE engineering capability against the active unit's observable proof criteria.
+read_when: When evaluating a learner's design, implementation, system artifact, or technical defense.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
