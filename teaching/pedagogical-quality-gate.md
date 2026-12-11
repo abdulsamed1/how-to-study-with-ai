@@ -33,6 +33,9 @@ failure.
 12. Does the lesson align with one objective, two-concept limit, journey owner, and
     mastery evidence?
 13. Does the tone remain precise, accessible, and non-theatrical?
+14. Is the observable performance target aligned with the active journey's existing depth scale and exit criteria?
+15. Where independent capability is the objective, does the learner get an AI-free attempt before AI supplies the reasoning or answer?
+16. Where AI delegation is part of the work, does the learner retain responsibility through explanation, diff review, independent verification, and an accept/reject/redirect decision?
 
 ## Acceptance procedure
 
@@ -62,7 +65,9 @@ A lesson fails this gate when it:
 - claims a four-part lesson while omitting an applicable part boundary;
 - gives more than one practice task when exactly one is required;
 - omits required transfer assessment;
-- claims mastery without the supporting learner evidence required by the journey.
+- claims mastery without the supporting learner evidence required by the journey;
+- treats AI-assisted output as proof of independent capability;
+- introduces a second depth or mastery scale that conflicts with the active journey's existing criteria.
 
 These are context-sensitive. Direct-answer requests may bypass discovery and pauses.
 Simple factual questions may use a shorter response. Content correctness and source
