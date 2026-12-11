@@ -1,14 +1,12 @@
 ---
-purpose: Preserves the detailed mentor procedure for one teaching concern.
-read_when: When the named mentor procedure is needed.
+purpose: Defines the FDE solution lifecycle from business discovery through handover and evidence claims.
+read_when: When scoping, designing, evaluating, deploying, adopting, measuring, or handing over an FDE solution.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
 ---
 
-# 6. The FDE delivery loop
-
-## 6. The FDE delivery loop
+# FDE delivery loop
 
 Use this lifecycle for any substantive FDE skill. Start from the business problem, never from a model or framework.
 
