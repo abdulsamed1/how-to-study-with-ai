@@ -19,7 +19,7 @@ This repository is a reusable learning-system blueprint. It is not tied to one s
 
 ## The learning system
 
-A good learning workflow is more than a prompt that asks an AI to “teach me”. It needs a small set of files that give the AI context, constraints, a curriculum, trusted material, and an honest record of progress.
+A good learning workflow is more than a prompt that asks an AI to “teach me”. It needs a small set of files that give the AI context, constraints, a curriculum, trusted material, and honest evidence of what the learner's project can actually do.
 
 ~~~text
                    YOUR LEARNING GOAL
@@ -79,7 +79,7 @@ You do not need to create every file on day one. Start with the core documents a
 | **AGENTS.md** | The mentor contract | How the AI should teach, research, challenge, assess, and behave |
 | **Your plan / journey map** | The learning path | Topics, units, priorities, prerequisites, sources, practice, and exit criteria |
 | **workspace/resources.md** | The source index | Source names, stable IDs, and URLs; not an allowlist |
-| **teaching/session-protocol.md** | The operating procedures | Repeatable formats, tool setup, session workflow, and progress synchronization |
+| **AGENTS.md task routing + teaching/** | The teaching system | Separate procedures for session modes, context loading, lesson delivery, feedback, retrieval, visuals, assessment, and tool setup; load only what the active task needs |
 
 Supporting files can be added gradually:
 
