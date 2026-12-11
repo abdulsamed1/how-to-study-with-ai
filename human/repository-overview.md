@@ -7,167 +7,73 @@ depends_on:
 
 # Learn with intent. Let the learner own the path.
 
-A portable, learner-led system for learning **any subject with AI**.
+This repository is a reusable blueprint for learning with AI. It helps turn a goal into a structured journey, ground explanations in relevant sources, practise useful capabilities, and preserve evidence from the project itself.
 
-Turn an ambitious goal into a structured learning journey. Give your AI mentor a clear role, work from trusted sources, practise what you learn, and declare your own current learning position.
+The current workspace demonstrates this approach with FDE and performance-engineering journeys. To use it for another subject, adapt the mission and journey; do not assume the existing curriculum already covers that subject.
 
-This repository is a reusable learning-system blueprint. It is not tied to one subject, one curriculum, or one AI provider. Use it for software engineering, mathematics, languages, university courses, professional certifications, career changes, research topics, or a personal project.
+## The operating model
 
- > **The idea:** Your goal defines the destination. Your plan defines the path. Your sources ground the learning. AI helps you think and practise. You decide where you are in the plan; project artifacts show what the system actually does.
+The learning workflow connects these responsibilities:
 
----
+1. **Define the outcome** in [workspace/mission.md](../workspace/mission.md): why the learner is studying, what success looks like, and which constraints matter.
+2. **Choose a journey** in [journeys/](../journeys/): follow its units, prerequisites, sources, practice, and exit criteria.
+3. **Find evidence** through [workspace/resources.md](../workspace/resources.md) and the wider available Project Sources. The index is a discovery aid, not an allowlist or a fixed reading path.
+4. **Declare the current position:** the learner names the journey, unit, and part for the session.
+5. **Teach and practise:** the mentor follows [AGENTS.md](../AGENTS.md) and the relevant procedure in [teaching/](../teaching/).
+6. **Preserve real project evidence:** keep implementation, tests, architecture decisions, evaluations, traces, deployment records, and operational documents with the project they describe.
 
-## The learning system
+The repository stores the mission, curriculum, source guidance, teaching procedures, and project artifacts. It does not reconstruct the learner's current position from chat history or keep a lesson-completion ledger.
 
-A good learning workflow is more than a prompt that asks an AI to “teach me”. It needs a small set of files that give the AI context, constraints, a curriculum, trusted material, and honest evidence of what the learner's project can actually do.
+## What makes the approach different?
 
-~~~text
-                   YOUR LEARNING GOAL
-                           |
-                           v
-                     workspace/mission.md
-                  Why am I learning?
-                  What does success mean?
-                           |
-                           v
-                 PLAN / JOURNEY MAP
-               What should I learn next?
-             What depends on what? Why?
-                           |
-             +-------------+-------------+
-             |             |             |
-             v             v             v
-          SOURCES       AI MENTOR      PRACTICE
-       workspace/resources.md      AGENTS.md      real tasks
-             |             |             |
-             +-------------+-------------+
-                           |
-                           v
-                  CURRENT LESSON / PRACTICE
-             Learner declares the unit and part
-                           |
-                           v
-                 ACTUAL PROJECT ARTIFACTS
-                code, tests, ADRs, reports, runs
-~~~
-
-The files are plain Markdown. The repository stores the mission, curriculum, source rules, and real project artifacts. The learner's current unit is declared by the learner; it is not reconstructed from chat history or stored in a Git progress ledger.
-
-## What makes it different?
-
-| Common AI study habit | This learning system |
+| Common study habit | This workspace's approach |
 |---|---|
-| Ask random questions whenever you feel stuck | Follow a goal and an ordered learning path |
-| Accept the first confident answer | Check important claims against named sources |
-| Read or watch content and call it progress | Demonstrate the skill with practice and evidence |
-| Let AI generate a complete roadmap and never revisit it | Update the path when your knowledge, goals, or constraints change |
-| Repeat the same easy questions | Use retrieval practice and new scenarios |
-| Trust AI-generated code or summaries as proof | Review, verify, explain, and apply the result yourself |
-| Start every session from zero | Reuse durable project files across tools and sessions |
+| Ask unrelated questions without a learning goal | Connect study to an observable outcome |
+| Accept a confident answer without checking it | Ground important claims in accessible sources |
+| Treat reading as proof of capability | Practise and inspect evidence of application |
+| Follow a roadmap without revisiting it | Adjust the path when goals or constraints change |
+| Repeat familiar questions | Revisit concepts in relevant, changed scenarios |
+| Treat generated code as proof | Review, verify, explain, and apply the result |
 
-The learning process separates exposure from application. Reading a chapter or giving an immediate correct answer is useful, but the learner owns decisions about what has been studied and when to move on. Real system claims must still be grounded in actual code, tests, reports, traces, deployments, or other project artifacts.
+Exposure and capability are different. Reading material or answering an immediate question can help learning, but neither alone establishes mastery. Claims about a system must be supported by its actual artifacts and results.
 
----
+## Main repository documents
 
-## The core files
-
-You do not need to create every file on day one. Start with the core documents and add supporting files when the learning journey needs them.
-
-| File | Responsibility | What belongs in it |
-|---|---|---|
-| **workspace/mission.md** | The destination | Why you are learning, observable outcomes, constraints, and out-of-scope topics |
-| **AGENTS.md** | The mentor contract | How the AI should teach, research, challenge, assess, and behave |
-| **Your plan / journey map** | The learning path | Topics, units, priorities, prerequisites, sources, practice, and exit criteria |
-| **workspace/resources.md** | The source index | Source names, stable IDs, and URLs; not an allowlist |
-| **AGENTS.md task routing + teaching/** | The teaching system | Separate procedures for session modes, context loading, lesson delivery, feedback, retrieval, visuals, assessment, and tool setup; load only what the active task needs |
-
-Supporting files can be added gradually:
-
-| File or folder | Responsibility |
+| Document or area | Responsibility |
 |---|---|
-| **GLOSSARY.md** | Short definitions for terms you have learned to use correctly |
-| **casebook/** | Real-world failure cases and transferable engineering lessons |
-| **lessons/** | Reusable lesson material, when it is useful to keep a lesson outside the chat |
-| **reference/** | Checklists, diagrams, decision tables, and concise reference sheets |
-| **assets/** | Shared styles or components for saved learning materials |
+| [AGENTS.md](../AGENTS.md) | Entry point, operating rules, and task routing |
+| [workspace/mission.md](../workspace/mission.md) | Learning outcome, constraints, and scope |
+| [journeys/](../journeys/) | Ordered learning units, prerequisites, sources, and practice/exit criteria |
+| [workspace/resources.md](../workspace/resources.md) | Source names, stable IDs, and URLs; not an approval list |
+| [teaching/](../teaching/) | Procedures for lessons, feedback, retrieval, visuals, assessment, and sessions |
+| [governance/](../governance/) | Source rules, writing conventions, and truthful capability claims |
+| [human/workflow.md](workflow.md) | Repeatable learner workflow |
+| [human/tool-setup.md](tool-setup.md) | Human guidance for connecting AI tools |
+| Capstone project | Actual software, tests, architecture, evaluation, deployment, and operational artifacts |
 
-### How the files work together
+Optional folders such as `casebook/`, `lessons/`, and `reference/` can hold reusable cases and learning materials when there is a clear need. Do not create supporting files merely to make the repository look more complete.
 
-**workspace/mission.md — Define success before collecting content**
+## Responsibilities and boundaries
 
-Avoid goals such as “learn Python” or “understand economics”. They are too broad to guide a useful learning process.
+### The learner owns progression
 
-Prefer an outcome that can be observed. For example:
+At the beginning of a session, the learner declares the journey, unit, and part. The mentor may recommend what to study next, but the learner decides when to move on. Do not create a separate progress ledger, learning-record folder, retrieval-target database, or session exports.
 
-- “Build and explain a small API that stores and validates customer orders.”
-- “Reach B2 speaking ability and handle a 15-minute conversation about work.”
-- “Pass the certification exam and explain the reasoning behind each answer.”
-- “Read a research paper critically and reproduce its main experiment.”
+### Sources ground explanations
 
-Include your available time, budget, starting level, preferred learning style, and topics you deliberately do not want to study.
+Search relevant Project Sources broadly, including material not named by the active unit. Use current official documentation and primary sources when technical behavior can change. Attribute claims only to material that was actually accessible and supports them. Distinguish source statements from mentor synthesis and examples.
 
-**AGENTS.md — Define how the AI should mentor you**
+### Project artifacts support project claims
 
-This is the behaviour contract, not the curriculum. It should explain how the mentor uses the other files and how it handles uncertainty.
+Keep tests, implementation code, architecture decision records, evaluation reports, traces, deployment evidence, and runbooks with the project they describe. Do not present a lab, generated code, or an unverified result as production experience.
 
-Useful rules include:
+### Teaching rules stay separate from curriculum
 
-- Read the current mission, the unit named by the learner, and the relevant sources before teaching.
-- Identify the next eligible topic from the plan. Respect prerequisites.
-- Teach before testing. Do not turn every session into an unexplained quiz.
-- Introduce a small number of concepts at a time.
-- Explain the source of important claims and distinguish source content from mentor synthesis.
-- Separate source-backed facts, recommendations, hypotheses, and practice scenarios.
-- Evaluate reasoning and application, not just the final answer.
-- Do not infer lesson completion or mastery from reading, AI output, memory, or chat history.
-- Ask the learner to review and explain work produced by an AI coding agent.
+`AGENTS.md` routes the mentor to the relevant teaching and governance procedures. Journey files define what to learn; teaching files define how to teach; governance files define evidence and source constraints. Keep these responsibilities distinct and follow the canonical file rather than copying its rules into multiple documents.
 
-**Your plan / journey map — Turn the goal into a path**
+## Choose the right guide
 
-A useful learning unit should normally define:
-
-1. A stable unit ID and a clear objective.
-2. Its priority.
-3. Required prerequisites.
-4. The sources to study.
-5. The lesson or practical scenario.
-6. One meaningful practice task.
-7. Exit evidence: what must be demonstrated before moving on.
-
-The plan is not a list of everything that exists in a field. It is a sequence of what you need next, based on your goal and current ability. Keep optional topics optional. Update the plan when evidence shows that a topic is already understood, a prerequisite is missing, or the goal has changed.
-
-**workspace/resources.md — Find useful learning material**
-
-The source index keeps stable IDs, source names, and URLs. It is a navigation aid, not an approved-source list, ranking, or fixed reading path. The Project's uploaded books and documents are the wider learning library. Search across all relevant Project Sources, including sources not named by the active unit.
-
-Do not maintain verification categories, file-format metadata, source-access labels, chapter assignments, or records of which pages the AI has read. Do not restrict a lesson to a preselected chapter. Explore the relevant books and documents broadly, then teach the useful content directly. Keep explanations grounded in material that actually supports them; do not attribute details to text that was not accessible.
-
-**Learner-owned progress — No progress ledger**
-
-The learner states the current journey, unit, and part at the start of each session. The mentor does not maintain a completion checklist or infer progress from chat history. It may give a next-unit recommendation, but the learner decides whether to move on.
-
-Keep actual capstone artifacts in the project they belong to. Tests, implementation code, ADRs, evaluation reports, traces, deployment evidence, and measured outcomes support claims about the system; they are not a personal progress diary.
-
----
-
-## Keep chat assistants connected to the current learning repository
-
-A reusable instruction is not a GitHub connection. **The prompt tells an assistant what it must do; an authorized integration or another working retrieval method gives it access to the files.** Users should configure both. Otherwise, the assistant may confidently follow yesterday's copy of the learning plan, which is not the same thing as following the live repository.
-
-Repository used in this example:
-
-`https://github.com/abdulsamed1/how-to-study-with-ai`
-
-### Set up repository access in each tool
-
-- **ChatGPT:** If GitHub is available in your account and chat experience, connect it from Settings → Apps (the exact menu can vary), authorize GitHub, and grant access to this repository. Ask the assistant to retrieve the required files for each session. OpenAI documents this as on-demand retrieval; it does not create a continuously synchronized repository index, and availability varies by plan and experience. The GitHub app described in the help article is read-only; use a repository-aware coding tool for edits. See [Connecting GitHub to ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt).
-- **Gemini:** Google's documented GitHub import flow is performed in the Gemini web app on a computer. The imported repository is a snapshot: later GitHub changes are not synced into that chat. Google also says this import feature is not available on mobile, although a chat started after import can be continued on a phone. Do not describe this flow as live repository access. See [Import a GitHub repository in Gemini](https://support.google.com/gemini/answer/16176929?hl=en-EN).
-- **DeepSeek, Kimi, or another mobile chat app:** Use live repository access only if that specific app currently offers a GitHub connector, MCP connection, or another authorized tool that can retrieve repository files. Verify the feature in that provider's official documentation and in the app itself. Pasting this instruction or a GitHub URL does not grant access. If no supported connection is available, use the manual fallback below.
-
-Product capabilities and account availability change. The links above describe the documented behavior checked for this README; users should re-check the provider's current documentation before relying on a workflow.
-
-### Portable repository instruction
-
-Add the following to the assistant's project instructions, custom instructions, Chatgpt instructions, or equivalent instruction field. If the app has no persistent instruction field, paste it at the start of each new chat.
-
-~~~text
+- Start with [README.md](../README.md) for the shortest entry point.
+- Use [human/workflow.md](workflow.md) to understand a study session.
+- Use [human/tool-setup.md](tool-setup.md) to connect an AI tool.
+- Use [AGENTS.md](../AGENTS.md) and its routed files for operational behavior.
