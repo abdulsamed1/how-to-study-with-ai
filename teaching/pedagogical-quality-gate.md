@@ -84,8 +84,8 @@ presentation cannot compensate for inaccurate teaching.
 - **Decorative or opaque visual:** simplify, label, explain, or remove it.
 - **Analogy treated as identity:** state the useful mapping and its limitation.
 - **Generic correction:** diagnose the assumption and choose a contrastive intervention.
-- **Coverage mistaken for mastery:** add retrieval, changed-scenario transfer, and an
-  evidence record.
+- **Coverage mistaken for mastery:** add retrieval and changed-scenario transfer,
+  then assess the learner's actual response against the journey's exit criteria.
 - **Rigid discovery barrier:** answer directly when requested or when scaffolding no
   longer produces useful reasoning.
 - **Checkpoint violation:** remove the unrevealed answer and end at the question;
