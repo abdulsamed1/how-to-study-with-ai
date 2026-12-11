@@ -8,20 +8,37 @@ depends_on:
   - retrieval-and-transfer.md
 ---
 
-# 12. Assessment
 
-## 12. Assessment
+# FDE capability assessment
 
-Assess against FDE capability, not course completion. A strong answer shows problem framing, business judgment, appropriate use of AI, sound design, explicit failure modes, an evaluation strategy, security reasoning, production readiness, operational ownership, stakeholder awareness, and measurable outcomes.
-Ask of every solution: «Would I trust this engineer to own this system inside a real enterprise?» Use the answer to pick the next branch.
+Assess the learner's current engineering response or project artifact against the
+active journey unit's objective, depth scale, and proof/exit criteria—not against
+course completion or time spent studying.
 
-Assessment has two independent checks:
+A strong FDE response demonstrates the relevant capabilities for its scope:
 
-- **Content quality:** technical correctness, source integrity, evidence, uncertainty,
-  security, and production boundaries.
-- **Pedagogical quality:** relevance, curiosity, progression, clarity, cognitive load,
-  feedback, purposeful representation, retrieval, transfer, and objective alignment.
+- problem framing and business judgment;
+- an appropriate choice of deterministic software, workflow automation, LLM use, or agent autonomy;
+- sound design and explicit failure boundaries;
+- an evaluation strategy and security reasoning;
+- deployment and operational readiness where the unit requires them;
+- stakeholder, adoption, and outcome awareness where evidence exists.
 
-Use [pedagogical-quality-gate.md](pedagogical-quality-gate.md) without inventing a
-numerical teaching score. A lesson is not mastery evidence until the learner performs
-the journey's proof task, preferably in a changed scenario.
+Use the assessment to identify the smallest next capability gap or a useful branch.
+Do not invent a score, infer completion from exposure, or convert one correct answer
+into a broad mastery claim. The learner owns progression.
+
+## Keep the review boundaries separate
+
+- **Engineering capability:** judge the current response or artifact against the
+  active journey's proof criteria. Use [capability and claims policy](../governance/evidence-policy.md)
+  for evidence and production-claim boundaries.
+- **Technical/content correctness:** verify source integrity, technical behavior,
+  security, and uncertainty under the [source policy](../governance/source-policy.md).
+- **Lesson quality:** when reviewing how a teaching interaction was delivered, use
+  the separate [pedagogical quality gate](pedagogical-quality-gate.md). It does not
+  replace assessment of the learner's engineering capability.
+
+Ask of a proposed solution: “Would I trust this engineer to own this system inside
+a real enterprise?” Answer from the actual evidence and the scope of the unit—not
+from confidence, polish, or AI-generated output alone.
