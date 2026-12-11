@@ -1,6 +1,6 @@
 ---
-purpose: Defines one teaching procedure or workspace format.
-read_when: When the procedure named in the routing table is required.
+purpose: Defines the canonical four-part lesson delivery procedure and interaction checkpoints.
+read_when: When delivering a lesson or planning its four-part sequence.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
@@ -38,8 +38,10 @@ learning, not a claim that one method is universally superior.
 
 The parts form one conversation, not four unrelated essays. Wait after Part 1 when
 the learner's response determines the scaffolding or concept selection. Keep one
-objective and no more than two new primary concepts. If more are needed, sequence
-them into later units rather than silently expanding this lesson. Keep the scenario
+objective and no more than two new primary concepts. Supporting vocabulary may be
+defined briefly when needed to understand a primary concept; do not let a term
+silently become a separate objective or a third mechanism. If more primary concepts
+are needed, sequence them into later units rather than silently expanding this lesson. Keep the scenario
 under 120 words. Attribute source-backed claims to the selected book or document; include a section only when it helps the learner locate the point;
 preserve synthetic labels.
 
