@@ -1,6 +1,6 @@
 ---
-purpose: Defines one teaching procedure or workspace format.
-read_when: When the procedure named in the routing table is required.
+purpose: Defines structured practice, changed-scenario defense drills, and retrieval procedure.
+read_when: When planning independent practice or a decision-card defense drill.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
