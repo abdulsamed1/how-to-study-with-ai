@@ -1,15 +1,12 @@
 ---
-purpose: Defines one teaching procedure or workspace format.
-read_when: When the procedure named in the routing table is required.
+purpose: Defines tool-specific and workspace setup, including chat modes and the implementation toolchain.
+read_when: When configuring an AI tool/workspace or validating the required implementation toolchain.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
 ---
 
 # P§6. Setting up each tool
-
-
-## P§6. Setting up each tool
 
 Per-tool setup lives here. [modes.md](modes.md) defines the modes; this file only
 says how to configure each tool.
