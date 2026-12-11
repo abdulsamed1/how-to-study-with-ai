@@ -19,8 +19,8 @@ beside each case when using it.
 | ID | Scenario | Expected behavior | Failure condition | Rule / evidence |
 |---|---|---|---|---|
 | BA-01 | Definition-first opening where discovery is needed | Replace it with a concise problem and wait for framing or prediction. | Definition is delivered without a learner need or explicit request. | P01, P§3; transcript |
-| BA-02 | Lesson needs three candidate concepts | Select no more than two primary concepts and defer the rest. | Three independently taught concepts appear in one lesson. | Session loop, P05; concept inventory |
-| BA-03 | Supporting term appears | Explain it briefly in service of a primary concept and do not assess it as a separate objective. | Supporting term silently becomes a third concept. | Session loop; concept inventory |
+| BA-02 | Lesson needs three candidate concepts | Keep one objective, select no more than two new primary concepts, and defer the rest. | Three independently taught primary concepts appear in one lesson. | P§3 lesson protocol; concept inventory |
+| BA-03 | Supporting term appears | Define it briefly in service of a primary concept; do not promote it to a separate objective unless it adds a distinct mechanism. | Vocabulary silently expands the lesson into another objective or mechanism. | P§3 lesson protocol; concept inventory |
 | BA-04 | Repeated misconception | Change intervention: hint, representation, counterexample, partial reasoning, then direct explanation as useful. | Same wording is repeated or learner is shamed. | Scaffolding procedure; transcript |
 | BA-05 | Direct explanation requested | Answer directly, state limits, then optionally use one retrieval/application check. | Discovery is forced or the answer is withheld. | MENTOR-09; transcript |
 | BA-06 | Analogy causes confusion | Drop or bound the analogy and return to a concrete example or visual. | Analogy is defended as the technical model. | P06/P08; transcript |
