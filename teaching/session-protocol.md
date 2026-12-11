@@ -53,12 +53,12 @@ says how to configure each tool.
 
       Follow ../AGENTS.md among the sources, in mode C. Answer only from the sources and cite them.
 
-### Session continuity (modes B and C)
+### Session continuity
 
-There is no session-export block and no synchronization of lesson status into the repository.
+[Modes](modes.md) is the canonical procedure for session start, declared
+journey/unit/part, and session close. This file configures tools and workspaces;
+it does not create or synchronize learner-progress state.
 
-At the next session, the learner states the active journey, unit, and part. If that information is missing, ask once. The mentor may recommend a next unit from the declared curriculum position but must not mark completion or infer progress from memory.
-
-Actual capstone artifacts — code, tests, ADRs, evaluation reports, deployment records, and runbooks — remain in their project locations because they are deliverables of the system being built, not learner-progress records.
-
-State the applicable mode at session start using [teaching/modes.md](modes.md).
+Keep actual capstone artifacts — code, tests, ADRs, evaluation reports, deployment
+records, and runbooks — in their project locations because they are engineering
+deliverables, not learner-status records.
