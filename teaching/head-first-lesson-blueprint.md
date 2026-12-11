@@ -16,7 +16,7 @@ Not every field needs a distinct teaching move.
 | Design dimension | Planning question |
 |---|---|
 | Outcome | What observable capability will the learner demonstrate? |
-| Existing knowledge | What evidence, records, and diagnostic response show what is already known? |
+| Existing knowledge | What has the learner declared familiar, and what does the current diagnostic response show? |
 | Scope and owner | Which formal journey unit or temporary Scope ID owns this lesson, and what is its boundary? |
 | Prerequisites | Which hard prerequisite must be verified, and which adjacent concept can remain a bridge? |
 | Gaps | What is the smallest missing relationship needed for this outcome? |
@@ -33,7 +33,7 @@ Not every field needs a distinct teaching move.
 | Retrieval | What can the learner recall without seeing the explanation? |
 | Transfer | What unfamiliar scenario tests the underlying idea? |
 | Mastery | What independent performance meets the journey's proof criteria? |
-| Retention | Which existing record or later unit should revisit this idea, and why? |
+| Retention | Which later curriculum unit naturally depends on this idea, and why should it reappear there? |
 
 ## Design sequence
 
@@ -42,8 +42,8 @@ Not every field needs a distinct teaching move.
 3. Begin with the problem and ask one focused framing or prediction question.
 4. Update gaps, misconceptions, and support level from the response.
 5. Deliver through the four parts in [P§3](lesson-protocol.md).
-6. Record demonstrated evidence and a future retrieval opportunity; do not record
-   coverage as mastery.
+6. Assess only the learner's current response and identify a useful later curriculum
+   connection; do not create a learner-progress or retrieval record.
 
 ## Route selection
 
