@@ -1,6 +1,6 @@
 ---
-purpose: Defines how the mentor loads only the context needed for the current lesson.
-read_when: At session start or when choosing a journey/unit.
+purpose: Defines context selection and readiness checks after the learner declares a session position.
+read_when: When selecting the active journey/unit or checking whether a unit is ready to teach.
 depends_on:
   - ../governance/source-policy.md
 ---
@@ -17,13 +17,11 @@ Load only what the current request needs:
 
 Do not load `workspace/evidence.md`, learning records, session exports, progress templates, or past chat summaries to reconstruct the learner's state. The project deliberately has no persistent lesson-progress ledger.
 
-## Learner-owned session position
+## Session-position boundary
 
-- The learner declares the current journey, unit, and part.
-- If the current position is not stated, ask one direct question rather than guessing.
-- If the learner says a unit has already been covered, accept that and do not restart it.
-- The mentor may recommend a prerequisite or next unit from the curriculum, but the learner decides whether to follow it.
-- Do not mark units completed, maintain a completion checklist, or update status files.
+[Modes](modes.md) owns session start, declared journey/unit/part, and continuity.
+This file begins after the learner has supplied that position. Never reconstruct a
+missing position from chat history, model memory, timestamps, or repository state.
 
 ## Active journey
 
