@@ -31,6 +31,9 @@ not a source of empirical validation or reusable content.
 | P12 | Use the existing retrieval records and future-session state for immediate and delayed retrieval. Do not create a competing review schedule. |
 | P13 | Test transfer in an unfamiliar scenario with changed constraints, inputs, risks, or goals. Reading is not mastery evidence. |
 | P14 | Use warmth, stories, and light humour only when they improve attention or meaning. Never trade away precision, accessibility, or depth. |
+| P15 | Set an observable performance target for each lesson. Use the journey's existing depth scale where defined; distinguish remembering, explaining, applying, diagnosing, evaluating, and designing without treating the taxonomy as a rigid sequence. |
+| P16 | When independent capability is the target, require an attempt without AI-generated reasoning or answers. Use AI afterward for feedback, comparison, and gap diagnosis; do not confuse assisted success with independent performance. |
+| P17 | Periodically review AI delegation choices in conversation: identify a skill being practised, a skill being delegated, and whether the learner can still explain, verify, modify, or reproduce the delegated result. Do not create a persistent learner log. |
 
 ## Evidence boundary
 
@@ -53,3 +56,6 @@ No preselected pedagogical source list, source ID, abstract, chapter, or reading
   principle in every lesson.
 - Preserve the evidence rule: a guided answer or generated artifact is not capability
   evidence until the learner demonstrates the skill.
+- Apply P15 using the active journey's existing depth scale and exit criteria; do not add a competing scale or mastery label.
+- Apply P16 only when independent performance is part of the objective. AI remains useful for explanation and feedback after the attempt.
+- Apply P17 as a brief, purposeful reflection when delegation choices affect the current work or professional goal; do not turn it into a recurring form or progress record.
