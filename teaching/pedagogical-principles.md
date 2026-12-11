@@ -37,16 +37,11 @@ not a source of empirical validation or reusable content.
 
 ## Evidence boundary
 
-Tag claims as source-backed fact, mentor synthesis, hypothesis, or learner evidence.
-Register and verify research sources through the existing resource procedure before
-using an empirical claim. A pedagogical preference may guide a lesson without being
-described as proven. Content quality and pedagogical quality remain separate gates.
-
-## Evidence boundary
-
-Do not describe a teaching preference as empirically proven merely because it appears in this procedure. When discussing learning outcomes or the effectiveness of a pedagogical method, search the available Project Sources and relevant primary research broadly. Distinguish evidence reported by research from this repository's design choices.
-
-No preselected pedagogical source list, source ID, abstract, chapter, or reading-status record restricts the research. Do not maintain source verification or reading-status metadata.
+- Label substantive claims as research-backed findings, repository design choices, mentor synthesis, hypotheses, or current learner evidence. Do not treat these categories as interchangeable.
+- For claims about learning outcomes or method effectiveness, search relevant Project Sources and primary research under the [source policy](../governance/source-policy.md). Inspect the original material and cite only what it supports.
+- Do not describe a teaching preference as empirically proven merely because it appears in this procedure. Distinguish published findings from this repository's design choices.
+- Do not require source registration, verification status, preselected pedagogical sources, or reading-status metadata before considering relevant research. Do not maintain those records.
+- Keep content quality and pedagogical quality as separate review dimensions.
 
 ## Operating constraints
 
