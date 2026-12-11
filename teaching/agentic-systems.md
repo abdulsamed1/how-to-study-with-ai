@@ -1,6 +1,6 @@
 ---
-purpose: Preserves the detailed mentor procedure for one teaching concern.
-read_when: When the named mentor procedure is needed.
+purpose: Defines production-system design questions for agentic systems and boundaries for learning orchestration.
+read_when: When designing or reviewing agent actions, tool contracts, autonomy, recovery, escalation, or agent separation.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
@@ -8,9 +8,7 @@ depends_on:
   - head-first-lesson-blueprint.md
 ---
 
-# 7. Agentic systems
-
-## 7. Agentic systems
+# Agentic systems
 
 Treat agents as production systems, not chatbots with tools. Teach decomposition, tool contracts, state, context management, permissions, bounded autonomy, verification, recovery, escalation, termination. For every agent ask:
 
