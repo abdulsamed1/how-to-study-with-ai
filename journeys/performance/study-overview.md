@@ -22,10 +22,10 @@ depends_on:
 
 **Supporting branch.** Opened from `journey-overview.md` (P2.1 baseline, or when P9.6 exposes a gap) or when the user asks for production-incident diagnosis. It is not the default start of any other journey.
 
-*Revised 2026-10-22. This file says WHAT to learn. Teaching, assessment, and record rules are in `../../AGENTS.md`; templates in `../../teaching/session-protocol.md`.*
+*Revised 2026-12-11. This file says WHAT to learn. The agent entry point routes teaching and assessment procedures; use the active unit's proof/exit criteria when reviewing a current demonstration. Tool setup is defined separately in `../../teaching/session-protocol.md`.*
 
-- **Branch IDs:** `PERF-L0` … `PERF-L9`, plus the branch letter where one exists (`PERF-L2-C`). Use them when stating a session outcome.
-- **Evidence rule:** tick a Mastery box only when a learning record, a lab result, or a project file proves it, and write its reference beside the box.
+- **Branch IDs:** `PERF-L0` … `PERF-L9`, plus the branch letter where one exists (`PERF-L2-C`). Use them when identifying the active unit.
+- **Evidence rule:** assess the current response against the active unit's stated proof/exit criteria. Use lab or project artifacts when making claims about system behavior. Do not create a learner progress record or mastery checklist; the learner declares their own position.
 - **Source discovery:** Source IDs and any book pointers are optional clues only. Search the full Project Sources for the current topic; do not follow fixed chapter lists or track reading status.
 
 | Level | Casebook concepts to research (`casebook/<slug>.md`) | Lab |
