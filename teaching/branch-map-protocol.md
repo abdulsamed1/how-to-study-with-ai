@@ -1,15 +1,12 @@
 ---
-purpose: Defines one teaching procedure or workspace format.
-read_when: When the procedure named in the routing table is required.
+purpose: Defines how to reuse an existing journey unit or create a temporary scope and branch map when none fits.
+read_when: When a topic has no suitable existing journey unit or needs multiple dependent temporary units.
 depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
 ---
 
 # P§10. Building a branch map (when the journey lacks lesson-level units)
-
-
-## P§10. Building a branch map (when the journey lacks lesson-level units)
 
 Use when the readiness check in [context loading](context-loading.md) finds no usable unit.
 
