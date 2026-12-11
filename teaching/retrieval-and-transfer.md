@@ -4,7 +4,7 @@ read_when: When planning a lesson, a retrieval question, a cumulative review, or
 depends_on:
   - pedagogical-principles.md
   - retrieval-protocol.md
-  - records.md
+  - ../governance/evidence-policy.md
 ---
 
 # Retrieval, retention, and transfer
