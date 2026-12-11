@@ -28,7 +28,7 @@ not a source of empirical validation or reusable content.
 | P09 | Revisit important ideas in changed contexts or representations. Repetition must add discrimination, connection, or retrieval value. |
 | P10 | Treat wrong answers as evidence about a mental model. Use contrast, counterexample, or a smaller hint without shame. |
 | P11 | Scaffold from reconsideration, to hint, observation, clarification, partial example, small demonstration, and direct explanation. Reduce support as capability grows. |
-| P12 | Use the existing retrieval records and future-session state for immediate and delayed retrieval. Do not create a competing review schedule. |
+| P12 | Use immediate retrieval and curriculum-linked re-encounters in later units. Do not create learner-specific retrieval records, future-session state, or a competing review schedule. |
 | P13 | Test transfer in an unfamiliar scenario with changed constraints, inputs, risks, or goals. Reading is not mastery evidence. |
 | P14 | Use warmth, stories, and light humour only when they improve attention or meaning. Never trade away precision, accessibility, or depth. |
 | P15 | Set an observable performance target for each lesson. Use the journey's existing depth scale where defined; distinguish remembering, explaining, applying, diagnosing, evaluating, and designing without treating the taxonomy as a rigid sequence. |
