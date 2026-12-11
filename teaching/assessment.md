@@ -5,7 +5,6 @@ depends_on:
   - ../governance/source-policy.md
   - ../governance/evidence-policy.md
   - pedagogical-quality-gate.md
-  - retrieval-and-transfer.md
 ---
 
 
