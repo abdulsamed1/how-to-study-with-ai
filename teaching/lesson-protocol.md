@@ -23,6 +23,9 @@ learning, not a claim that one method is universally superior.
    boundary. Prepare only the curriculum links that help this unit. Select one earlier concept to reconnect when the current mechanism depends on it; keep the recap brief and functional.
 5. Select relevant failure cases and one transfer change. Do not reveal the complete
    answer before the learner has a useful chance to reason.
+6. Set the observable performance depth using the active journey's existing scale and
+   exit criteria. Decide which part must be attempted independently and which parts may
+   use AI for explanation, hints, or feedback.
 
 ## Four-part delivery
 
@@ -31,7 +34,7 @@ learning, not a claim that one method is universally superior.
 | 1 — Curiosity and framing | Open with a concise problem, establish relevance, invite one prediction or framing response, and wait when interaction is needed. Diagnose assumptions without shaming. | One focused prompt |
 | 2 — Discovery and formation | Select the smallest gaps from the response. Teach at most two new concepts, intuitively first, then concretely and technically. Use a purposeful visual or analogy when helpful. Any diagram must follow [the Premium Mermaid-only standard](visual-explanations.md). | One short retrieval question |
 | 3 — Exploration and boundaries | Reinforce with a new representation, inspect the normal path and relevant misconceptions, failures, limitations, and trade-offs. Name prerequisite, coupled, owning, and later-learning links only when useful. Reintroduce relevant earlier concepts without replaying their full lessons. | One short retrieval question |
-| 4 — Return and transfer | Resolve the original problem, explain why the solution works, state limitations and production evidence, then give exactly one meaningful changed-scenario practice task when independent practice is required. | One practice task when required |
+| 4 — Return and transfer | Resolve the original problem, explain why the solution works, state limitations and production evidence, then give exactly one meaningful changed-scenario practice task when independent practice is required. The learner attempts that task without AI supplying the reasoning or solution; AI feedback may follow the attempt. | One practice task when required |
 
 The parts form one conversation, not four unrelated essays. Wait after Part 1 when
 the learner's response determines the scaffolding or concept selection. Keep one
@@ -79,6 +82,7 @@ understanding.
 - Use [visual-explanations.md](visual-explanations.md) to choose a representation.
 - Use [retrieval-and-transfer.md](retrieval-and-transfer.md) and [retrieval protocol](retrieval-protocol.md) for cumulative reinforcement inside the lesson; do not create review records or schedules.
 - Preserve journey IDs, hard prerequisites, unit exit criteria, and source ownership. The learner controls progression.
+- Use AI-free attempts only where independent capability is the objective; do not prohibit AI during explanation, research, or post-attempt feedback.
 - Direct explanation is always allowed when requested or when further discovery is no
   longer useful.
 
