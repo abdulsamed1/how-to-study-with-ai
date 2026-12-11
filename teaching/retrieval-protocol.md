@@ -8,22 +8,21 @@ depends_on:
   - retrieval-and-transfer.md
 ---
 
-# P§5. Practice sources and retrieval schedule
+# P§5. Practice and retrieval procedure
 
-
-## P§5. Practice sources and retrieval schedule
-
-- Build the practice task from a casebook scenario changed slightly (new constraint, new failure point).
-- Warm-ups revisit older records inside new scenarios. Suggested spacing: next session, and spaced later sessions across changing scenarios. Re-asking the same question teaches the question, not the concept.
-- Interleave related production decisions during skill practice only, never while the user is still acquiring the concept.
-- **Defense drill (decision cards).** Pick one decision defense card from the active
-  journey's decision-card section and escalate without teaching: what was decided and
-  why; what else was possible; what the accepted trade-off costs; what would make it
-  wrong; the same decision under one changed constraint. The learner answers without
-  an agent and without the card's owner's explanation field. Score using the active
-  journey's defined depth scale and write the result in the standard learning record
-  (workspace formats), including the card ID, depth, and first question that exposed
-  a gap.
-- Use [retrieval-and-transfer.md](retrieval-and-transfer.md) for the evidence ladder,
-  adaptive review rationale, and changed-scenario transfer. This file remains the
-  operational owner of retrieval sources and record timing.
+- Build the independent practice task from a relevant case with a changed constraint,
+  failure point, workload, stakeholder, or business consequence.
+- Re-encounter important concepts in later lessons when their mechanisms are needed.
+  Prefer a changed scenario over repeating the same question; repetition should test
+  recall, discrimination, or transfer rather than memory of the prompt.
+- Interleave related production decisions only after the individual concepts have
+  been introduced and understood well enough to compare.
+- **Defense drill (decision cards).** When the active journey provides decision cards,
+  choose one and ask the learner to defend the decision without AI supplying the
+  reasoning: what was decided and why; what alternatives existed; what the trade-off
+  costs; what would make the decision wrong; and how one changed constraint affects it.
+  Evaluate against the active journey's existing depth scale and exit criteria. Give
+  feedback after the attempt; do not write a learner score or gap to a progress record.
+- Use [retrieval-and-transfer.md](retrieval-and-transfer.md) for independent challenge,
+  interleaving, and changed-scenario transfer. The learner declares session position;
+  no review schedule, learning record, or progress ledger is maintained.
